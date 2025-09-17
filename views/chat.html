@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat App</title>
+  <!-- ربط ملف التنسيقات -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar">
+      <div class="top">
+        <div class="profile">
+          <div class="avatar" id="myAvatar">HM</div>
+          <div class="user-meta">
+            <div class="name" id="myName">Hassan Mohamed</div>
+            <div class="status">متصل</div>
+          </div>
+        </div>
+        <div class="controls">
+          <button title="رسائل" class="icon-btn">💬</button>
+          <button title="المزيد" class="icon-btn">⋯</button>
+        </div>
+      </div>
+
+      <div class="search">
+        <input id="searchInput" placeholder="بحث أو بدء محادثة" />
+      </div>
+
+      <!-- قائمة الأشخاص -->
+      <div id="usersList" class="users-list"></div>
+
+      <!-- قائمة المحادثات -->
+      <div class="chats" id="chatsList"></div>
+
+      <div class="new-chat">
+        <button class="btn" id="newChatBtn">محادثة جديدة</button>
+      </div>
+    </aside>
+
+    <!-- ===== Chat Area ===== -->
+    <main class="chat-area">
+      <div class="chat-header">
+        <div class="left">
+          <div class="avatar" id="chatAvatar">AH</div>
+          <div>
+            <div class="title" id="chatTitle">Ahmed Ali</div>
+            <div class="subtitle" id="chatSubtitle">آخر ظهور قبل قليل</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="messages-wrap" id="messagesWrap">
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <div class="composer">
+        <div class="actions">
+          <button class="icon-btn" id="attachBtn" title="مرفقات">📎</button>
+          <button class="icon-btn" title="GIF">🎞️</button>
+          <button class="icon-btn" id="emojiBtn" title="إيموجي">😊</button>
+        </div>
+        <textarea id="messageInput" placeholder="اكتب رسالة"></textarea>
+        <button class="send-btn" id="sendBtn">↩</button>
+        <input type="file" id="fileInput" style="display:none" />
+      </div>
+    </main>
+  </div>
+
+  <!-- مكتبة الإيموجي -->
+  <script src="https://cdn.jsdelivr.net/npm/@joeattardi/emoji-button@3.0.2/dist/index.min.js"></script>
+  <!-- ربط ملف الجافاسكربت -->
+  <script src="app.js"></script>
+</body>
+</html>
